@@ -37,7 +37,7 @@ Explicit non-goal:
 
 The user requested two reusable Codex-oriented operational profiles:
 
-- `ios-tester`: an execution-focused black-box iOS tester using `xcodebuildmcp-cli`, a simple `gpt-5.5` medium-effort model, tenex-edge replies, and per-project notes under `~/.agents/homes/ios-tester/<project>/notes`.
+- `ios-tester`: a black-box iOS tester using `xcodebuildmcp-cli`, `gpt-6.2-sol` at medium effort, Mosaico replies, and per-project notes under `~/.agents/homes/ios-tester/<project>/notes`.
 - `ios-ux-ui-critic`: the same simulator and tenex-edge flow, but focused on UX/UI product critique with a stronger model setting such as `gpt-5.5` xhigh or Opus, and notes under `~/.agents/homes/ios-ux-ui-critic/<project>/notes`.
 
 The user emphasized that both profiles must be reusable artifacts in `~/touch-grass`, not configuration applied to the current computer. The profiles must say that each runtime agent manages its own home directory and notes.

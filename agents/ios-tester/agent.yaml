@@ -3,7 +3,7 @@ id: ios-tester
 name: iOS Tester
 description: Executes iOS app flows on disposable simulators using only user-visible app behavior.
 kind: operational-agent-profile
-model: gpt-5.5
+model: gpt-6.2-sol
 reasoning_effort: medium
 skills:
 - xcodebuildmcp-cli
